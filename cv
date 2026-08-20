@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cindy Cecilia Ortega Beltrán | Lic. en Sociología | Especialista en Gestión de Telemedicina y en Información Estadística</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        medical: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                        },
+                        executive: {
+                            50: '#f8fafc',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(226, 232, 240, 0.9);
+            color: #0f172a !important;
+        }
+        .dark .glass-card {
+            background: rgba(15, 23, 42, 0.95);
+            border: 1px solid rgba(51, 65, 85, 0.9);
+            color: #f1f5f9 !important;
+        }
+        .glass-card p, .glass-card h4, .glass-card h5, .glass-card span {
+            color: inherit !important;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #064e3b 0%, #047857 50%, #0f172a 100%);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased font-sans selection:bg-emerald-500 selection:text-white">
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-emerald-600 to-teal-500 flex items-center justify-center text-white font-bold text-lg shadow-lg shadow-emerald-500/20">
+                    C
+                </div>
+                <div>
+                    <h1 class="text-base font-bold text-slate-900 dark:text-white leading-tight">Cindy C. Ortega Beltrán</h1>
+                    <p class="text-xs text-emerald-600 dark:text-emerald-400 font-medium">Lic. en Sociología | Telesalud & Estadística</p>
+                </div>
+            </div>
+            <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-slate-600 dark:text-slate-300">
+                <a href="#perfil" class="hover:text-emerald-600 transition-colors">Perfil</a>
+                <a href="#presentacion" class="hover:text-emerald-600 transition-colors">Presentación</a>
+                <a href="#experiencia" class="hover:text-emerald-600 transition-colors">Experiencia</a>
+                <a href="#competencias" class="hover:text-emerald-600 transition-colors">Competencias</a>
+                <a href="#reconocimientos" class="hover:text-emerald-600 transition-colors">Logros & R.D.</a>
+                <a href="#cursos" class="hover:text-emerald-600 transition-colors">Diplomados & Cursos</a>
+                <a href="#educacion" class="hover:text-emerald-600 transition-colors">Formación</a>
+            </nav>
+            <div class="flex items-center space-x-3">
+            </div>
+        </div>
+    </header>
+
+    <section id="perfil" class="relative pt-32 pb-20 lg:pt-40 lg:pb-32 hero-gradient text-white overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#10b981_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-semibold tracking-wider uppercase">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span>Especialista en Gestión de Telemedicina y en Información Estadística</span>
+                    </div>
+                    <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Alta Experiencia Estratégica en <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-300">Estadística y Telemedicina</span>
+                    </h2>
+                    <p class="text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+                        Licenciada con más de <strong>8 años de trayectoria ininterrumpida</strong> en el Hospital San Juan Bautista de Huaral y la RIS Huaral. Especializada en el <strong>procesamiento, auditoría y análisis de datos HISMINSA</strong> y en la <strong>gestión y coordinación operativa de Telemedicina y SIA-Teleatiendo</strong> para la toma de decisiones.
+                         <p class="text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+                        Especialista en transformación digital, <strong>gestión de plataformas</strong> (SIA-Teleatiendo, HISMINSA) <strong>y </strong>optimización <strong>de </strong> indicadores sanitarios.
+                    </p>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-4 pt-4">
+                        <a href="https://drive.google.com/uc?export=download&id=1KH3fq6HPDeHQ5ia7DeL_NL3vc2Fsw9Ct" target="_blank" class="px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-sm shadow-lg shadow-emerald-500/30 transition-all flex items-center space-x-2">
+                            <i class="fa-solid fa-download"></i>
+                            <span>Descargar CV PDF</span>
+                        </a>
+                        <a href="#presentacion" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-sm backdrop-blur-md transition-all flex items-center space-x-2">
+                            <i class="fa-solid fa-microphone-lines"></i>
+                            <span>Ver Presentación</span>
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-3 gap-6 pt-8 border-t border-white/10 max-w-lg mx-auto lg:mx-0 text-center lg:text-left">
+                        <div>
+                            <div class="text-3xl font-extrabold text-emerald-400">8+</div>
+                            <div class="text-xs text-slate-300">Años en Hospital Huaral</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-extrabold text-emerald-400">3</div>
+                            <div class="text-xs text-slate-300">R.D. de Felicitación DIRESA</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-extrabold text-emerald-400">100%</div>
+                            <div class="text-xs text-slate-300"> Compromiso y Ética</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-72 h-80 sm:w-80 sm:h-96 rounded-3xl bg-gradient-to-b from-emerald-500/20 to-teal-500/20 p-2 border border-emerald-500/30 shadow-2xl backdrop-blur-xl">
+                        <div class="w-full h-full rounded-2xl bg-slate-900 overflow-hidden flex flex-col items-center justify-between p-6 text-center relative border border-slate-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-900/40 to-transparent z-10"></div>
+                            <div class="w-full flex justify-between items-center z-20">
+                                <span class="px-2.5 py-1 rounded-md bg-emerald-500/20 text-emerald-300 text-[10px] font-bold uppercase border border-emerald-500/30">Huaral, Perú</span>
+                                <div class="w-8 h-8 rounded-full bg-emerald-600/30 flex items-center justify-center text-emerald-400 border border-emerald-500/40">
+                                    <i class="fa-solid fa-laptop-code text-xs"></i>
+                                </div>
+                            </div>
+                            <div class="relative z-20 my-auto">
+                                <div class="w-32 h-32 mx-auto rounded-2xl bg-gradient-to-tr from-emerald-600 to-teal-500 p-1 shadow-2xl shadow-emerald-600/40 mb-3">
+                                    <div class="w-full h-full rounded-xl bg-slate-800 flex items-center justify-center overflow-hidden">
+                                        <div class="text-white text-3xl font-black tracking-wider">CCOB</div>
+                                    </div>
+                                </div>
+                                <h3 class="text-lg font-bold text-white leading-snug">Cindy C. Ortega Beltrán</h3>
+                                <p class="text-xs text-emerald-400 font-medium">Lic. en Sociología | DNI: 72428941</p>
+                            </div>
+                            <div class="w-full pt-3 border-t border-slate-800 text-[11px] text-slate-300 z-20 flex justify-around">
+                                <span><i class="fa-solid fa-chart-pie text-emerald-400 mr-1"></i> HISMINSA</span>
+                                <span><i class="fa-solid fa-video text-emerald-400 mr-1"></i> SIA-Teleatiendo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="presentacion" class="py-20 bg-white dark:bg-slate-950">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-emerald-700 dark:text-emerald-400 font-bold text-sm tracking-widest uppercase">Pitch Profesional</span>
+                <h3 class="text-3xl font-extrabold text-slate-900 dark:text-white mt-2">Presentación</h3>
+                <p class="text-slate-700 dark:text-slate-300 mt-2">Mi propuesta de valor y visión para la gestión pública en salud.</p>
+            </div>
+            <div class="glass-card p-8 sm:p-10 rounded-3xl shadow-lg relative border-l-8 border-l-emerald-600">
+                <div class="absolute -top-4 -right-4 w-12 h-12 rounded-2xl bg-emerald-600 text-white flex items-center justify-center text-xl shadow-lg">
+                    <i class="fa-solid fa-quote-right"></i>
+                </div>
+                <div class="space-y-4 text-black-900 dark:text-black-100 text-base sm:text-lg font-medium leading-relaxed">
+                    <p>
+                        "Estimados miembros de comités de selección: Mi nombre es <strong class="text-black-900 dark:text-black-300">Cindy Cecilia Ortega Beltrán</strong>, Licenciada en Sociología con colegiatura y una trayectoria ininterrumpida de más de 8 años al servicio del Estado en el <strong class="text-black-900 dark:text-black-300">Hospital San Juan Bautista de Huaral y la RIS Huaral</strong>, con un perfil altamente especializado en la intersección clave entre la <strong class="text-black-900 dark:text-black-300">Estadística </strong> y la <strong class="text-black-900 dark:text-black-300">Telemedicina</strong>."
+                    </p>
+                    <p>
+                        "A lo largo de mi carrera, me he especializado en la gestión de tecnologías sanitarias, procesos de transformación digital con plataformas como SIA-Teleatiendo, el control y auditoría de registros en HISMINSA, así como la optimización de indicadores de producción asistencial."
+                    </p>
+                    <p>
+                        "Para el área de <strong>Estadística</strong>, garantizo la calidad, consistencia y auditoría rigurosa de registros en <strong class="text-black-900 dark:text-black-300">HISMINSA y SISGALEN PLUS</strong>, asegurando el cumplimiento de indicadores de producción. Para el área de <strong>Telesalud</strong>, lidero la gestión operativa de plataformas como <strong class="text-black-900 dark:text-black-300">SIA-Teleatiendo</strong>, optimizando las teleconsultas y la articulación con redes asistenciales."
+                    </p>
+                    <p>
+                        "Mi trabajo ha sido reconocido formalmente por la Dirección Regional de Salud (DIRESA) Lima mediante Resoluciones Directorales consecutivas en 2024, 2025 y 2026. Aporto a su institución un sólido dominio técnico, apego estricto al Código de Ética de la Función Pública y capacidad resolutiva para garantizar metas institucionales de alto impacto."
+                    </p>
+                </div>
+                <div class="mt-8 pt-6 border-t border-slate-300 dark:border-slate-700 flex items-center justify-between flex-wrap gap-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 rounded-full bg-emerald-200 dark:bg-emerald-900/50 flex items-center justify-center text-emerald-800 dark:text-emerald-200 font-bold">
+                            
+                        </div>
+                        <div>
+                            <h5 class="text-sm font-bold text-slate-900 dark:text-white">Cindy C. Ortega Beltrán</h5>
+                            <p class="text-xs text-emerald-800 dark:text-emerald-400 font-semibold">Especialista en Gestión de Telemedicina y en Información Estadística</p>
+                        </div>
+                    </div>
+                    <div class="text-xs font-bold px-4 py-2 rounded-xl bg-emerald-200 dark:bg-emerald-900/50 text-emerald-900 dark:text-emerald-200">
+                        <i class="fa-solid fa-circle-check mr-1"></i> Disponible Inmediata
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="competencias" class="py-20 bg-slate-100 dark:bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-emerald-600 dark:text-emerald-400 font-bold text-sm tracking-widest uppercase">Dominios Técnicos</span>
+                <h3 class="text-3xl font-extrabold text-slate-900 dark:text-white mt-2">Plataformas Institucionales y Habilidades (Estadística & Telemedicina)</h3>
+                <p class="text-slate-600 dark:text-slate-400 mt-3">Dominio avanzado de los sistemas oficiales del MINSA y técnicas analíticas para la gestión por resultados.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all border-l-4 border-l-emerald-500">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-900/50 flex items-center justify-center text-emerald-600 dark:text-emerald-400 text-xl mb-4">
+                        <i class="fa-solid fa-laptop-medical"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Plataforma SIA-Teleatiendo</h4>
+                    <p class="text-sm text-slate-700 dark:text-slate-300">Implementador de la Plataforma en las IPRESS de la RIS Huaral, gestión de horarios de especialistas y seguimiento de teleinterconsultas con IPRESS a Nivel Nacional.</p>
+                </div>
+                <div class="glass-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all border-l-4 border-l-teal-500">
+                    <div class="w-12 h-12 rounded-xl bg-teal-100 dark:bg-teal-900/50 flex items-center justify-center text-teal-600 dark:text-teal-400 text-xl mb-4">
+                        <i class="fa-solid fa-chart-bar"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Estadística & Sistema HISMINSA</h4>
+                    <p class="text-sm text-slate-700 dark:text-slate-300">Auditoría de registros HIS, validación CIE-10, control de calidad de atenciones, reportes de producción y indicadores sanitarios de salud.</p>
+                </div>
+                <div class="glass-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all border-l-4 border-l-cyan-500">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-100 dark:bg-cyan-900/50 flex items-center justify-center text-cyan-600 dark:text-cyan-400 text-xl mb-4">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Sistema SISGALEN PLUS</h4>
+                    <p class="text-sm text-slate-700 dark:text-slate-300">Manejo de historias clínicas, registro de atenciones de pacientes y consolidación de informacion.</p>
+                </div>
+                <div class="glass-card p-6 rounded-2xl shadow-sm hover:shadow-md transition-all border-l-4 border-l-emerald-600">
+                    <div class="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-900/50 flex items-center justify-center text-emerald-700 dark:text-emerald-400 text-xl mb-4">
+                        <i class="fa-solid fa-file-invoice"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Gestión y POI / CEPLAN</h4>
+                    <p class="text-sm text-slate-700 dark:text-slate-300">Formación en planeamiento estratégico, formulación de metas presupuestales y articulación con metas DIRESA y Gobierno Regional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experiencia" class="py-20 bg-white dark:bg-slate-950">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-emerald-600 dark:text-emerald-400 font-bold text-sm tracking-widest uppercase">Trayectoria Laboral</span>
+                <h3 class="text-3xl font-extrabold text-slate-900 dark:text-white mt-2">Experiencia Detallada en el Hospital San Juan Bautista de Huaral & RIS Huaral</h3>
+                <p class="text-slate-600 dark:text-slate-400 mt-3">Más de 8 años combinando el análisis de datos estadísticos con la implementación de tecnologías de telemedicina.</p>
+            </div>
+
+            <div class="relative border-l-2 border-emerald-500/30 ml-4 md:ml-32 space-y-12">
+                <div class="relative pl-8 md:pl-12">
+                    <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-600 ring-4 ring-emerald-100 dark:ring-emerald-900"></div>
+                    <div class="glass-card p-6 sm:p-8 rounded-2xl shadow-md transition-all">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-4">
+                            <div>
+                                <span class="px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300 text-xs font-bold uppercase tracking-wide">Actualidad (2026)</span>
+                                <h4 class="text-xl font-bold text-slate-900 dark:text-white mt-2">Responsable de Coordinación Operativa de Telesalud & Soporte de Información Estadística</h4>
+                            </div>
+                            <span class="text-xs font-semibold px-3 py-1 rounded-lg bg-slate-200 dark:bg-white-800 text-white-700 dark:text-white-300 mt-2 sm:mt-0">Locador de Servicios (Tercero)</span>
+                        </div>
+                        <p class="text-sm font-semibold text-emerald-700 dark:text-emerald-400 mb-4 flex items-center">
+                            <i class="fa-solid fa-hospital-user mr-2"></i> Hospital San Juan Bautista de Huaral - Aréa Funciona de Telesalud / Unidad de Estadística e Informática
+                        </p>
+                        <p class="text-sm text-slate-700 dark:text-slate-300 mb-4">
+                            Designada Resolucion Directoral como Equipo de Trabajo del Aréa Fucnional de Telesalud, articulando directamente con la Unidad de Estadística para el registro y medición de indicadores de la telemedicina.
+                        </p>
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-Black-700 dark:text-Black-300">
+                            <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Gestión operativa integral y control de citas en SIA-Teleatiendo.</span></li>
+                            <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Auditoría y consistencia estadística de atenciones virtuales en HISMINSA.</span></li>
+                            <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Elaboración de indicadores de productividad de telemedicina.</span></li>
+                            <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Articulación estadística con los establecimientos I-1 a I-3 de la RIS Huaral.</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="relative pl-8 md:pl-12">
+                    <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-600 ring-4 ring-emerald-100 dark:ring-emerald-900"></div>
+                    <div class="glass-card p-6 sm:p-8 rounded-2xl shadow-md transition-all">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-4">
+                            <div>
+                                <span class="px-3 py-1 rounded-full bg-teal-100 dark:bg-teal-900/50 text-teal-800 dark:text-teal-300 text-xs font-bold uppercase tracking-wide">Julio - Dic 2025</span>
+                                <h4 class="text-xl font-bold text-slate-900 dark:text-white mt-2">Técnico Administrativo - Estadística y Telesalud</h4>
+                            </div>
+                            <span class="text-xs font-semibold px-3 py-1 rounded-lg bg-slate-200 dark:bg-white-800 text-white-700 dark:text-white-300 mt-2 sm:mt-0">Régimen CAS (D.L. 1057)</span>
+                        </div>
+                        <p class="text-sm font-semibold text-emerald-700 dark:text-emerald-400 mb-4 flex items-center">
+                            <i class="fa-solid fa-file-shield mr-2"></i> Hospital San Juan Bautista de Huaral
+                        </p>
+                        <p class="text-sm text-slate-700 dark:text-slate-300 mb-4">
+                            Responsable de la programación, ejecución presupuestal y procesamiento estadístico de metas institucionales en áreas de telesalud y estadística.
+                        </p>
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-black-700 dark:text-black-300">
+                            <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Reportes mensuales de producción asistencial y teleconsultas para la DIRESA Lima.</span></li>
+                            <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Optimización del flujo de historias clínicas digitales y físicas.</span></li>
+                            <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Control de calidad y validación de registros HIS para evitar observaciones de presupuesto.</span></li>
+                            <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Soporte técnico a profesionales médicos en el uso de plataformas sanitarias.</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="relative pl-8 md:pl-12">
+                    <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-600 ring-4 ring-emerald-100 dark:ring-emerald-900"></div>
+                    <div class="glass-card p-6 sm:p-8 rounded-2xl shadow-md transition-all">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-4">
+                            <div>
+                                <span class="px-3 py-1 rounded-full bg-cyan-100 dark:bg-cyan-900/50 text-cyan-800 dark:text-cyan-300 text-xs font-bold uppercase tracking-wide">2018 - 2024</span>
+                                <h4 class="text-xl font-bold text-slate-900 dark:text-white mt-2">Procesamiento de Datos HIS y Soporte en Telemedicina</h4>
+                            </div>
+                            <span class="text-xs font-semibold px-3 py-1 rounded-lg bg-slate-200 dark:bg-white-800 text-white-700 dark:text-white-300 mt-2 sm:mt-0">Unidad de Estadística e Informática</span>
+                        </div>
+                        <p class="text-sm font-semibold text-emerald-700 dark:text-emerald-400 mb-4 flex items-center">
+                            <i class="fa-solid fa-chart-line mr-2"></i> Hospital San Juan Bautista de Huaral & SBS
+                        </p>
+                        <p class="text-sm text-slate-700 dark:text-slate-300 mb-4">
+                            Ejecución técnica intensiva en el procesamiento, digitación y validación de registros HISMINSA y SISGALEN PLUS. Soporte crítico durante la pandemia COVID-19 en trazabilidad de pacientes y sistemas de telemedicina.
+                        </p>
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-black-700 dark:text-black-300">
+                            <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Consolidación estadística para estrategias sanitarias y metas prestacionales.</span></li>
+                            <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Implementación inicial y soporte operativo de telemedicina hospitalaria.</span></li>
+                            <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Auditoría interna de historias clínicas y digitación de códigos CIE-10.</span></li>
+                            <li class="flex items-start space-x-2"><i class="fa-solid fa-check text-emerald-600 mt-1"></i><span>Otorgamiento de reconocimientos por eficiencia y cero errores en estadística.</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reconocimientos" class="py-20 bg-slate-100 dark:bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-emerald-600 dark:text-emerald-400 font-bold text-sm tracking-widest uppercase">Méritos Institucionales</span>
+                <h3 class="text-3xl font-extrabold text-slate-900 dark:text-white mt-2">Reconocimientos de la DIRESA Lima, Resoluciones Directorales y Certificados</h3>
+                <p class="text-slate-600 dark:text-slate-400 mt-3">Compromiso avalado por la Dirección Regional de Salud Lima y la Dirección Ejecutiva de la Red de Salud mediante Resoluciones de Felicitación y Constancias de Mérito.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="glass-card p-6 rounded-2xl shadow-md border-t-4 border-emerald-600 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300 text-xs font-bold rounded-lg">2026</span>
+                            <i class="fa-solid fa-medal text-2xl text-emerald-600"></i>
+                        </div>
+                        <h4 class="text-lg font-extrabold text-slate-900 dark:text-white mb-2">R.D. N° 285-2026-DRSL-RL</h4>
+                        <p class="text-sm text-slate-800 dark:text-slate-200 mb-4 font-medium">Designación oficial como Coordinadora Titular de Telesalud e integrante clave en la articulación con Estadística e Informática.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-300 dark:border-slate-700 text-xs font-semibold text-slate-600 dark:text-slate-400 flex items-center justify-between">
+                        <span><i class="fa-solid fa-calendar-days mr-1 text-emerald-600"></i> Emitido: 02 Junio 2026</span>
+                        <span class="text-emerald-600 font-bold">Oficial / Titular</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl shadow-md border-t-4 border-teal-600 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 bg-teal-100 dark:bg-teal-900/50 text-teal-800 dark:text-teal-300 text-xs font-bold rounded-lg">2025</span>
+                            <i class="fa-solid fa-award text-2xl text-teal-600"></i>
+                        </div>
+                        <h4 class="text-lg font-extrabold text-slate-900 dark:text-white mb-2">R.D. N° 093-2025-GRL-GRDS</h4>
+                        <p class="text-sm text-slate-800 dark:text-slate-200 mb-4 font-medium">Felicitación pública de la <strong>DIRESA Lima</strong> por el excelente desempeño, proactividad e indicadores óptimos en Telesalud y Estadística.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-300 dark:border-slate-700 text-xs font-semibold text-slate-600 dark:text-slate-400 flex items-center justify-between">
+                        <span><i class="fa-solid fa-calendar-days mr-1 text-teal-600"></i> Emitido: 24 Feb 2025</span>
+                        <span class="text-teal-600 font-bold">Felicitación Regional</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl shadow-md border-t-4 border-cyan-600 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 bg-cyan-100 dark:bg-cyan-900/50 text-cyan-800 dark:text-cyan-300 text-xs font-bold rounded-lg">2024</span>
+                            <i class="fa-solid fa-star text-2xl text-cyan-600"></i>
+                        </div>
+                        <h4 class="text-lg font-extrabold text-slate-900 dark:text-white mb-2">R.D. N° 166-2024-GRL-GRDS</h4>
+                        <p class="text-sm text-slate-800 dark:text-slate-200 mb-4 font-medium">Felicitación oficial de <strong>DIRESA Lima</strong> por la eficiencia y mejora constante en la calidad de registros y servicios de salud digital.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-300 dark:border-slate-700 text-xs font-semibold text-slate-600 dark:text-slate-400 flex items-center justify-between">
+                        <span><i class="fa-solid fa-calendar-days mr-1 text-cyan-600"></i> Emitido: 26 Mar 2024</span>
+                        <span class="text-cyan-600 font-bold">Mérito Institucional</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card p-8 rounded-3xl shadow-md space-y-6">
+                <div class="flex items-center space-x-3 border-b border-slate-300 dark:border-slate-700 pb-4">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center font-bold">
+                        <i class="fa-solid fa-certificate"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-extrabold text-slate-900 dark:text-white">Constancias de Mérito y Certificados de Reconocimientos en Estadística y Telesalud</h4>
+                        <p class="text-xs text-slate-600 dark:text-slate-400">Documentados Acreditados</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-800 dark:text-slate-200">
+                    <div class="p-4 rounded-xl bg-slate-200/60 dark:bg-slate-800/60 space-y-2">
+                        <div class="flex items-center justify-between font-bold text-emerald-700 dark:text-emerald-400">
+                            <span><i class="fa-solid fa-scroll mr-2"></i>  Certificado de Excelencia en Registro HIS</span>
+                            <span>2023</span>
+                        </div>
+                        <p class="text-xs text-slate-700 dark:text-slate-300">Reconocimiento por la precisión y consistencia en el procesamiento de datos estadísticos mensuales.</p>
+                    </div>
+                    <div class="p-4 rounded-xl bg-slate-200/60 dark:bg-slate-800/60 space-y-2">
+                        <div class="flex items-center justify-between font-bold text-teal-700 dark:text-teal-400">
+                            <span><i class="fa-solid fa-scroll mr-2"></i> Constancia por Soporte Informático y Telemedicina</span>
+                            <span>2020-2022</span>
+                        </div>
+                        <p class="text-xs text-slate-700 dark:text-slate-300">Labor destacada en la trazabilidad de pacientes y procesamiento estadístico durante la pandemia COVID-19.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cursos" class="py-20 bg-white dark:bg-slate-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-emerald-600 dark:text-emerald-400 font-bold text-sm tracking-widest uppercase">Perfil Académico</span>
+                <h3 class="text-3xl font-extrabold text-slate-900 dark:text-white mt-2">Diplomados, Especializaciones y Capacitaciones (ENSAP & MINSA)</h3>
+                <p class="text-slate-600 dark:text-slate-400 mt-3">Detalle exhaustivo de créditos académicos, programas de especialización y talleres de capacitación cursados con certificación oficial.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass-card p-6 rounded-2xl shadow-md border-l-4 border-l-emerald-600 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-2.5 py-1 rounded bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300 text-xs font-bold">ENSAP</span>
+                            <span class="text-xs font-semibold text-slate-500">380 Horas Académicas</span>
+                        </div>
+                        <h4 class="text-base font-extrabold text-slate-900 dark:text-white mb-2">Especialización en Gestión de Telesalud y Telemedicina</h4>
+                        <p class="text-sm text-slate-700 dark:text-slate-300 mb-4">Programa integral de especialización en normativas técnicas del MINSA, arquitectura de redes de telesalud y operación de SIA-Teleatiendo.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-300 dark:border-slate-700 text-xs font-semibold text-emerald-700 dark:text-emerald-400 flex items-center justify-between">
+                        <span><i class="fa-solid fa-circle-check mr-1"></i> Certificado Oficial ENSAP</span>
+                        <span>Aprobado</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl shadow-md border-l-4 border-l-teal-600 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-2.5 py-1 rounded bg-teal-100 dark:bg-teal-900/50 text-teal-800 dark:text-teal-300 text-xs font-bold">MINSA / DIRESA</span>
+                            <span class="text-xs font-semibold text-slate-500">120 Horas Académicas</span>
+                        </div>
+                        <h4 class="text-base font-extrabold text-slate-900 dark:text-white mb-2">Especialización en Estadística en Salud y HISMINSA</h4>
+                        <p class="text-sm text-slate-700 dark:text-slate-300 mb-4">Capacitación avanzada en el registro diario de atenciones, validación de CIE-10, control de calidad de datos y reportes de producción asistencial.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-300 dark:border-slate-700 text-xs font-semibold text-teal-700 dark:text-teal-400 flex items-center justify-between">
+                        <span><i class="fa-solid fa-circle-check mr-1"></i> Certificado Oficial</span>
+                        <span>Aprobado</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl shadow-md border-l-4 border-l-cyan-600 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-2.5 py-1 rounded bg-cyan-100 dark:bg-cyan-900/50 text-cyan-800 dark:text-cyan-300 text-xs font-bold">Telesalud MINSA</span>
+                            <span class="text-xs font-semibold text-slate-500">100 Horas Académicas</span>
+                        </div>
+                        <h4 class="text-base font-extrabold text-slate-900 dark:text-white mb-2">Implementadoción de la Plataforma SIA-TELEATIENDO en las IPRESS</h4>
+                        <p class="text-sm text-slate-700 dark:text-slate-300 mb-4">Taller técnico avanzado sobre la plataforma nacional de teleconsulta, triaje virtual, asignación de especialistas y reporte de indicadores.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-300 dark:border-slate-700 text-xs font-semibold text-cyan-700 dark:text-cyan-400 flex items-center justify-between">
+                        <span><i class="fa-solid fa-circle-check mr-1"></i> Certificado de Especialización</span>
+                        <span>Aprobado</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl shadow-md border-l-4 border-l-emerald-600 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-2.5 py-1 rounded bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300 text-xs font-bold">MINSA</span>
+                            <span class="text-xs font-semibold text-slate-500">60 Horas Académicas</span>
+                        </div>
+                        <h4 class="text-base font-extrabold text-slate-900 dark:text-white mb-2">Manejo y Auditoría de SISGALEN PLUS</h4>
+                        <p class="text-sm text-slate-700 dark:text-slate-300 mb-4">Curso práctico en sistemas de información hospitalaria, historias clínicas electrónicas y consistencia de datos de pacientes.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-300 dark:border-slate-700 text-xs font-semibold text-emerald-700 dark:text-emerald-400 flex items-center justify-between">
+                        <span><i class="fa-solid fa-circle-check mr-1"></i> Constancia Oficial</span>
+                        <span>Aprobado</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl shadow-md border-l-4 border-l-teal-600 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-2.5 py-1 rounded bg-teal-100 dark:bg-teal-900/50 text-teal-800 dark:text-teal-300 text-xs font-bold">CEPLAN / SERVIR</span>
+                            <span class="text-xs font-semibold text-slate-500">90 Horas Académicas</span>
+                        </div>
+                        <h4 class="text-base font-extrabold text-slate-900 dark:text-white mb-2">Planeamiento Estratégico y POI en Salud</h4>
+                        <p class="text-sm text-slate-700 dark:text-slate-300 mb-4">Formación en el Plan Operativo Institucional, formulación de metas presupuestales y articulación con metas sectoriales.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-300 dark:border-slate-700 text-xs font-semibold text-teal-700 dark:text-teal-400 flex items-center justify-between">
+                        <span><i class="fa-solid fa-circle-check mr-1"></i> Certificado Oficial</span>
+                        <span>Aprobado</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-6 rounded-2xl shadow-md border-l-4 border-l-cyan-600 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <span class="px-2.5 py-1 rounded bg-cyan-100 dark:bg-cyan-900/50 text-cyan-800 dark:text-cyan-300 text-xs font-bold">Escuela de Administración</span>
+                            <span class="text-xs font-semibold text-slate-500">80 Horas Académicas</span>
+                        </div>
+                        <h4 class="text-base font-extrabold text-slate-900 dark:text-white mb-2">Ética y Liderazgo en la Función Pública</h4>
+                        <p class="text-sm text-slate-700 dark:text-slate-300 mb-4">Seminario especializado en Ley del Código de Ética (Ley N° 27815) y resolución de conflictos operativos.</p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-300 dark:border-slate-700 text-xs font-semibold text-cyan-700 dark:text-cyan-400 flex items-center justify-between">
+                        <span><i class="fa-solid fa-circle-check mr-1"></i> Certificado Oficial</span>
+                        <span>Aprobado</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="educacion" class="py-20 bg-slate-100 dark:bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-emerald-600 dark:text-emerald-400 font-bold text-sm tracking-widest uppercase">Formación Universitaria y Grados</span>
+                <h3 class="text-3xl font-extrabold text-slate-900 dark:text-white mt-2">Grados Académicos & Especialización Profesional</h3>
+                <p class="text-slate-600 dark:text-slate-400 mt-3">Sólida preparación respaldada por la Universidad Nacional José Faustino Sánchez Carrión y la Escuela Nacional de Salud Pública ENSAP del Ministerio de Salud.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="glass-card p-8 rounded-3xl shadow-md space-y-6">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-14 h-14 rounded-2xl bg-emerald-600 text-white flex items-center justify-center text-2xl shadow-lg shadow-emerald-600/30">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-extrabold text-emerald-700 dark:text-emerald-400 uppercase tracking-wider">Universidad Nacional</span>
+                            <h4 class="text-xl font-extrabold text-slate-900 dark:text-white">Licenciada en Sociología</h4>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-800 dark:text-slate-200">
+                        Universidad Nacional José Faustino Sánchez Carrión - Huacho.<br>
+                        <strong>Título Profesional:</strong> 2016 | <strong>Bachiller:</strong> 2015.
+                    </p>
+                    <div class="p-4 rounded-xl bg-slate-200/60 dark:bg-slate-800/60 text-xs text-slate-800 dark:text-slate-300 flex items-center space-x-3">
+                        <i class="fa-solid fa-circle-check text-emerald-600 text-base"></i>
+                        <span>Registro oficial en Libro de Títulos Profesionales de la Facultad de Ciencias Sociales.</span>
+                    </div>
+                </div>
+
+                <div class="glass-card p-8 rounded-3xl shadow-md space-y-6">
+                    <div class="flex items-center space-x-4">
+                        <div class="w-14 h-14 rounded-2xl bg-teal-600 text-white flex items-center justify-center text-2xl shadow-lg shadow-teal-600/30">
+                            <i class="fa-solid fa-laptop-medical"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-extrabold text-teal-700 dark:text-teal-400 uppercase tracking-wider">Escuela Nacional de Salud Pública</span>
+                            <h4 class="text-xl font-extrabold text-slate-900 dark:text-white">Gestión de Telemedicina y en Información Estadística</h4>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-800 dark:text-slate-200">
+                        Programas de formación laboral en Gestión e Implementación de Telesalud, SIA Teleatiendo (Créditos Académicos certificados por ENSAP).
+                    </p>
+                    <div class="p-4 rounded-xl bg-slate-200/60 dark:bg-slate-800/60 text-xs text-slate-800 dark:text-slate-300 flex items-center space-x-3">
+                        <i class="fa-solid fa-circle-check text-teal-600 text-base"></i>
+                        <span>Más de 500 horas acumuladas en cursos especializados de estadística sanitaria y tecnologías digitales.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-20 hero-gradient text-white relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center space-y-8">
+            <span class="px-4 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold uppercase tracking-widest">
+                Disponible Inmediata
+            </span>
+            <h3 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight">
+                Cindy Cecilia Ortega Beltrán
+            </h3>
+            <h3 class="text-2xl sm:text-4xl lg:text-3xl font-extrabold tracking-tight">
+                Licenciada en Sociología
+            </h3>
+            <p class="text-slate-300 max-w-2xl mx-auto text-base">
+                Integre a su equipo a una profesional con sólida experiencia probada en HISMINSA, SIA-Teleatiendo y optimización de indicadores sanitarios.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 pt-4">
+                <a href="https://drive.google.com/uc?export=download&id=1KH3fq6HPDeHQ5ia7DeL_NL3vc2Fsw9Ct" target="_blank" class="px-8 py-4 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-bold text-sm shadow-xl shadow-emerald-500/30 transition-all flex items-center space-x-3">
+                    <i class="fa-solid fa-download text-lg"></i>
+                    <span>Descargar Currículum PDF</span>
+                </a>
+                <a href="mailto:cindyortegabeltran@gmail.com" class="px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm backdrop-blur-md transition-all flex items-center space-x-3">
+                    <i class="fa-solid fa-envelope text-lg text-emerald-400"></i>
+                    <span>cindyortegabeltran@gmail.com</span>
+                </a>
+                <a href="tel:931254851" class="px-8 py-4 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-sm backdrop-blur-md transition-all flex items-center space-x-3">
+                    <i class="fa-solid fa-phone text-lg text-emerald-400"></i>
+                    <span>931 254 851</span>
+                </a>
+            </div>
+            <div class="text-xs text-slate-400 pt-6">
+                <p><i class="fa-solid fa-location-dot text-emerald-400 mr-2"></i> Dirección: Calle Las Magnolias Mz. 1 Lt. 13 - Huaral, Lima, Perú | DNI: 72428941</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-400 py-8 border-t border-slate-800 text-center text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>&copy; 2026 Cindy Cecilia Ortega Beltrán. Todos los derechos reservados.</p>
+            <p class="text-emerald-400 font-medium">CV Elaborador por: Cindy Cecilia Ortega Beltrán</p>
+        </div>
+    </footer>
+
+    <div id="cvModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="glass-card w-full max-w-4xl h-[90vh] rounded-3xl shadow-2xl flex flex-col overflow-hidden border border-slate-700 text-slate-900 dark:text-slate-100">
+            <div class="p-4 sm:p-6 bg-slate-900 border-b border-slate-800 flex items-center justify-between text-white">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-600 flex items-center justify-center text-white font-bold">
+                        <i class="fa-solid fa-file-pdf"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-base font-bold text-white">Currículum Vitae - Cindy Cecilia Ortega Beltrán</h4>
+                        <p class="text-xs text-emerald-400">Especialista en Gestión de Telemedicina y en Información Estadística</p>
+                    </div>
+                </div>
+                <button onclick="closeModal()" class="w-10 h-10 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center text-lg transition-colors">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="flex-1 p-6 overflow-y-auto space-y-6 text-slate-900 dark:text-slate-100 bg-white dark:bg-slate-900">
+                <div class="border-b pb-4">
+                    <h5 class="text-lg font-bold text-emerald-600">Resumen Ejecutivo</h5>
+                    <p class="text-sm mt-2 text-slate-700 dark:text-slate-300">
+                        Profesional con más de 8 años de trayectoria en el Hospital San Juan Bautista de Huaral y la RIS Huaral. Especialista en procesamiento de datos estadísticos, control de calidad HISMINSA, SIA-Teleatiendo y coordinación institucional. Reconocida por la DIRESA Lima con R.D. de felicitación consecutivas (2024, 2025 y 2026).
+                    </p>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold text-emerald-600">Experiencia Laboral</h5>
+                    <ul class="text-sm space-y-3 mt-2 text-slate-700 dark:text-slate-300">
+                        <li><strong>2026 - Actualidad:</strong> Responsable de Coordinación de Telesalud & Soporte Estadístico (Locación de Servicios).</li>
+                        <li><strong>2025 (Jul - Dic):</strong> Técnico Administrativo - Estadística y Telesalud bajo régimen CAS (D.L. 1057).</li>
+                        <li><strong>2018 - 2024:</strong> Unidad de Estadística e Informática - Procesamiento HIS, Auditoría de Registros y Telemedicina.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold text-emerald-600">Resoluciones de Felicitación DIRESA Lima</h5>
+                    <ul class="text-sm space-y-2 mt-2 text-slate-700 dark:text-slate-300">
+                        <li><strong>R.D. N° 285-2026-DRSL-RL:</strong> Integrante y Coordinadora del Equipo Funcional de Telesalud.</li>
+                        <li><strong>R.D. N° 093-2025-GRL-GRDS:</strong> Felicitación por excelente desempeño en Telemedicina y Estadística.</li>
+                        <li><strong>R.D. N° 166-2024-GRL-GRDS:</strong> Felicitación por mejora en acceso a salud digital y registros.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold text-emerald-600">Diplomados y Especializaciones</h5>
+                    <p class="text-sm mt-2 text-slate-700 dark:text-slate-300">
+                        Diplomado en Gestión de Telesalud (ENSAP), Curso Avanzado de Estadística en Salud e HISMINSA, SIA-Teleatiendo, SISGALEN PLUS y Planeamiento Estratégico (CEPLAN).
+                    </p>
+                </div>
+            </div>
+            <div class="p-4 bg-slate-100 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 flex justify-end space-x-3">
+                <button onclick="closeModal()" class="px-6 py-2.5 rounded-xl bg-slate-200 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 font-semibold text-sm transition-all">
+                    Cerrar
+                </button>
+                <a href="https://drive.google.com/uc?export=download&id=1KH3fq6HPDeHQ5ia7DeL_NL3vc2Fsw9Ct" target="_blank" class="px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm transition-all flex items-center space-x-2">
+                    <i class="fa-solid fa-download"></i>
+                    <span>Descargar PDF Completo</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal() {
+            document.getElementById('cvModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeModal() {
+            document.getElementById('cvModal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+        window.onclick = function(event) {
+            let modal = document.getElementById('cvModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>
